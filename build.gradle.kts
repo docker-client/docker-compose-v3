@@ -62,7 +62,7 @@ dependencies {
   implementation(libs.moshiKotlin)
   testImplementation("com.beust:klaxon:5.6")
 
-  implementation("com.google.re2j:re2j:1.8")
+  implementation("com.google.re2j:re2j:1.9")
 //    implementation("com.github.fge:json-schema-validator:2.2.6")
 
   testImplementation("org.jetbrains.kotlin:kotlin-test-junit5:${libs.versions.kotlin.get()}")
